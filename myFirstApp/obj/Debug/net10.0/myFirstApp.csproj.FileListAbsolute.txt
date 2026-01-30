@@ -1,0 +1,15 @@
+C:\Users\Gursa\OneDrive\Desktop\CODING\DOT_NET Learning\myFirstApp\bin\Debug\net10.0\myFirstApp.exe
+C:\Users\Gursa\OneDrive\Desktop\CODING\DOT_NET Learning\myFirstApp\bin\Debug\net10.0\myFirstApp.deps.json
+C:\Users\Gursa\OneDrive\Desktop\CODING\DOT_NET Learning\myFirstApp\bin\Debug\net10.0\myFirstApp.runtimeconfig.json
+C:\Users\Gursa\OneDrive\Desktop\CODING\DOT_NET Learning\myFirstApp\bin\Debug\net10.0\myFirstApp.dll
+C:\Users\Gursa\OneDrive\Desktop\CODING\DOT_NET Learning\myFirstApp\bin\Debug\net10.0\myFirstApp.pdb
+C:\Users\Gursa\OneDrive\Desktop\CODING\DOT_NET Learning\myFirstApp\obj\Debug\net10.0\myFirstApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gursa\OneDrive\Desktop\CODING\DOT_NET Learning\myFirstApp\obj\Debug\net10.0\myFirstApp.AssemblyInfoInputs.cache
+C:\Users\Gursa\OneDrive\Desktop\CODING\DOT_NET Learning\myFirstApp\obj\Debug\net10.0\myFirstApp.AssemblyInfo.cs
+C:\Users\Gursa\OneDrive\Desktop\CODING\DOT_NET Learning\myFirstApp\obj\Debug\net10.0\myFirstApp.csproj.CoreCompileInputs.cache
+C:\Users\Gursa\OneDrive\Desktop\CODING\DOT_NET Learning\myFirstApp\obj\Debug\net10.0\myFirstApp.sourcelink.json
+C:\Users\Gursa\OneDrive\Desktop\CODING\DOT_NET Learning\myFirstApp\obj\Debug\net10.0\myFirstApp.dll
+C:\Users\Gursa\OneDrive\Desktop\CODING\DOT_NET Learning\myFirstApp\obj\Debug\net10.0\refint\myFirstApp.dll
+C:\Users\Gursa\OneDrive\Desktop\CODING\DOT_NET Learning\myFirstApp\obj\Debug\net10.0\myFirstApp.pdb
+C:\Users\Gursa\OneDrive\Desktop\CODING\DOT_NET Learning\myFirstApp\obj\Debug\net10.0\myFirstApp.genruntimeconfig.cache
+C:\Users\Gursa\OneDrive\Desktop\CODING\DOT_NET Learning\myFirstApp\obj\Debug\net10.0\ref\myFirstApp.dll
